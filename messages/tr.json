@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | Fullstack Web Geliştirici",
+    "description": "Yuri Verbitsky Portföyü — Next.js, React, NestJS ve TypeScript ile hızlı, temiz ve etkileyici web uygulamaları geliştiren Fullstack Web Geliştirici."
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Yuri Verbitsky Portföyü başlatılıyor...",
+    "skip": "Geçmek için tıklayın veya Esc tuşuna basın"
+  },
+  "navbar": {
+    "about": "HAKKIMDA",
+    "projects": "PROJELER",
+    "skills": "YETENEKLER",
+    "contacts": "İLETİŞİM",
+    "more": "DAHA FAZLA",
+    "language": "DİL",
+    "openMenu": "Gezinme menüsünü aç",
+    "closeMenu": "Gezinme menüsünü kapat",
+    "backToTop": "Yukarı çık",
+    "crtLabel": "CRT",
+    "crtTitle": "Retro CRT monitör efektini aç/kapat",
+    "onlineStatus": "Çevrimiçi · Projelere açık",
+    "scrollTop": "YUKARI"
+  },
+  "languageModal": {
+    "title": "DİL SEÇİN",
+    "subtitle": "Bölgenizi ve arayüz dilini seçin",
+    "searchPlaceholder": "Dil, ülke veya kod ara...",
+    "clearSearch": "Aramayı temizle",
+    "resetFilters": "Filtreleri sıfırla",
+    "empty": "Eşleşen dil veya ülke bulunamadı.",
+    "active": "AKTİF",
+    "allContinents": "Tüm Bölgeler",
+    "continents": {
+      "europe": "Avrupa",
+      "northAmerica": "Kuzey Amerika",
+      "southAmerica": "Güney Amerika",
+      "asia": "Asya ve Orta Doğu",
+      "oceania": "Okyanusya"
+    },
+    "statusReady": "Anında geçmek için bir karta tıklayın",
+    "statusLocales": "19 dil · 5 kıta",
+    "statusEsc": "Kapatmak için Esc"
+  },
+  "welcome": {
+    "statusBanner": "ÇEVRİMİÇİ · YENİ PROJELERE AÇIK",
+    "projects": "Gerçek Proje",
+    "experience": "Yıl Deneyim",
+    "libs": "Kütüphane",
+    "frameworks": "Framework",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "Cesur fikirleri hayata geçiren temiz ve modern web uygulamaları geliştiriyorum",
+    "role": "FULLSTACK WEB GELİŞTİRİCİ",
+    "name": "Yuri Verbitsky",
+    "media": "Beni sosyal medyada bulun — bağlantılar aşağıda",
+    "statusHelp": "Yardım için F1'e basın",
+    "statusSlide": "Hazır",
+    "statusCpu": "CPU Kullanımı",
+    "restoreWindow": "portfolio.exe'yi geri yükle",
+    "helpTitle": "Portföy Yardımı (F1)",
+    "helpIntro": "Yuri Verbitsky'nin interaktif Win98 OS portföyüne hoş geldiniz!",
+    "helpTips": "Bölümler arasında gezinmek için üst çubuğu kullanın, CRT efektini istediğiniz zaman açıp kapatın, teknoloji yığınını görmek için projelere tıklayın veya dili anında değiştirin.",
+    "helpClose": "Anladım"
+  },
+  "fastLine": {
+    "design": "TASARIM",
+    "wdev": "WEB GELİŞTİRME",
+    "prog": "PROGRAMLAMA",
+    "ai": "YAPAY ZEKA",
+    "fuls": "FULLSTACK"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — Not Defteri",
+    "cardTwoTitle": "now_building.txt — Not Defteri",
+    "first": "Dört yıl önce üniversitede ilk kez web geliştirmeyi denedim. Açıkçası oyun geliştirmeye yöneleceğimi düşünüyordum ama web sitesi kodlamak beni beklenmedik şekilde içine çekti.",
+    "second": "O zamandan beri ufkumu genişletiyorum: ilk basit sayfalardan üretime hazır fullstack uygulamalara geçerek modern mimariler ve güçlü arayüzler geliştiriyorum.",
+    "third": "Şu anda ikinci üniversitemde okuyor, modern framework ve araçları test ediyor, web'i daha hızlı, akıcı ve akılda kalıcı hale getirmenin yeni yollarını arıyorum."
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "Detayları, teknoloji yığınını ve canlı bağlantıyı görmek için bir projeye tıklayın",
+    "viewDetails": "Detaylar",
+    "openLive": "Siteyi Aç",
+    "currentSite": "Mevcut Site",
+    "close": "Kapat",
+    "techStack": "Teknoloji Yığını",
+    "prevPage": "Önceki sayfa",
+    "nextPage": "Sonraki sayfa",
+    "prevProject": "Önceki proje",
+    "nextProject": "Sonraki proje",
+    "pageLabel": "Sayfa",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky Portföyü",
+        "category": "Kişisel Portföy",
+        "description": "Next.js App Router, çok dilli yerelleştirme, Motion animasyonları ve interaktif Win98 pencereleriyle geliştirilmiş retro Windows 98 × siberpunk portföyü."
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky Sanat Galerisi",
+        "category": "Sanatçı Vitrini ve Galeri",
+        "description": "Sanatçı Irina Verbitsky için temiz görsel hiyerarşiye ve duyarlı tasarıma sahip çok dilli çevrimiçi portföy ve sanat galerisi."
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "Bilgisayarlı Görü Web Uygulaması",
+        "description": "Modern istemci arayüzünü gerçek zamanlı görüntü işleme için Python FastAPI + OpenCV arka ucuyla birleştiren fullstack uygulama."
+      },
+      "montagePortfolio": {
+        "title": "Skipper — Video Kurgu Portföyü",
+        "category": "Yaratıcı Portföy",
+        "description": "Bir video editörü için showreel'ler, öne çıkan projeler ve akıcı geçişlerle tasarlanmış dinamik vitrin sitesi."
+      },
+      "happyStudio": {
+        "title": "HAPPY Fotoğraf Stüdyosu",
+        "category": "Ticari Web Sitesi",
+        "description": "Salon tanıtımları, görsel galeriler, hizmet detayları ve mobil öncelikli gezinme sunan modern fotoğraf stüdyosu sitesi."
+      },
+      "hotLook": {
+        "title": "HOT LOOK — Kadın Giyim Mağazası",
+        "category": "E-Ticaret Web Uygulaması",
+        "description": "Koleksiyon kataloğu, duyarlı ürün kartları ve akıcı alışveriş deneyimi sunan çevrimiçi moda mağazası."
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "Benim için her proje yalnızca kod değil, bir fikrin çalışan bir ürüne dönüşme hikâyesidir. Her arayüzün arkasında net bir mantık, o mantığın arkasında ise gerçek kullanıcı dostluğu olsun isterim."
+  },
+  "skills": {
+    "title": "YETENEKLER",
+    "windowTitle": "skills.sys",
+    "systemNote": "Sistem durumu: üretime hazır",
+    "categories": {
+      "frontend": "Frontend",
+      "languages": "Diller",
+      "tools": "Backend ve Araçlar"
+    }
+  },
+  "tabs": {
+    "frontend": "Uygulamaların kullanıcıya dönük kısmını geliştiriyor, hızlı, erişilebilir ve görsel olarak ayırt edici arayüzler tasarlıyorum.\n\nNext.js ve React ile temiz bileşen mimarileri kurarak akıcı kullanıcı deneyimleri sunmaktan keyif alıyorum.",
+    "languages": "Bu diller teknoloji yığınımın temelini oluşturuyor. Her gün arayüzler, güvenilir iş mantığı ve ölçeklenebilir uygulamalar geliştirmek için kullanıyorum.\n\nHataları erkenden yakalamak için katı TypeScript tiplemesini tercih ediyorum.",
+    "tools": "Frontend'in ötesinde NestJS ile fullstack çalışıyor, Motion ve Zustand gibi modern React araçlarını aktif kullanıyorum.\n\nGüçlü mimari, akıcı animasyonlar ve öngörülebilir durum yönetimiyle ürünleri uçtan uca teslim ediyorum."
+  },
+  "contacts": {
+    "title": "İLETİŞİM",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — Mesaj Yaz",
+    "statusReady": "Göndermeye hazır",
+    "statusCheck": "İşaretli alanları kontrol edin",
+    "statusSending": "Gönderiliyor...",
+    "form": {
+      "name": "ADINIZ",
+      "namePlaceholder": "örn. Emre Yılmaz",
+      "email": "E-POSTA",
+      "emailPlaceholder": "ad@ornek.com",
+      "message": "MESAJINIZ",
+      "messagePlaceholder": "Projenizden veya fikrinizden bahsedin...",
+      "submit": "MESAJ GÖNDER",
+      "sending": "GÖNDERİLİYOR..."
+    },
+    "errors": {
+      "name": "Ad 2–50 harf arasında olmalıdır",
+      "email": "Lütfen geçerli bir e-posta adresi girin",
+      "message": "Mesaj 10–1000 karakter arasında olmalıdır (HTML etiketi olmadan)"
+    },
+    "alternative": "Formu doldurun veya...",
+    "social": "Beni sosyal medyada bulun — aşağıya tıklayın",
+    "copyEmail": "E-postayı kopyala",
+    "copied": "Kopyalandı!",
+    "modal": {
+      "errorTitle": "HATA",
+      "errorMessage": "Lütfen göndermeden önce tüm alanları doğru şekilde doldurun.",
+      "successTitle": "MESAJ HAZIR",
+      "successDelivered": "Teşekkürler! Mesajınız başarıyla gönderildi. En kısa sürede dönüş yapacağım.",
+      "successFallback": "Mesaj doğrulandı! Doğrudan posta sunucusu henüz yapılandırılmadı — e-posta uygulamanızla hemen göndermek için aşağıya tıklayın.",
+      "openMailApp": "E-posta Uygulamasında Aç",
+      "ok": "TAMAM"
+    }
+  },
+  "footer": {
+    "developer": "Geliştirme: Yuri Verbitsky",
+    "design": "Tasarım: Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}

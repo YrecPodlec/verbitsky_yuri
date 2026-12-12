@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | 全栈 Web 开发者",
+    "description": "Yuri Verbitsky 个人作品集 — 使用 Next.js、React、NestJS 和 TypeScript 打造高速、简洁且富有表现力的 Web 应用。"
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "正在启动 Yuri Verbitsky 作品集...",
+    "skip": "点击或按 Esc 键跳过"
+  },
+  "navbar": {
+    "about": "关于我",
+    "projects": "项目作品",
+    "skills": "专业技能",
+    "contacts": "联系我",
+    "more": "更多信息",
+    "language": "语言",
+    "openMenu": "打开导航菜单",
+    "closeMenu": "关闭导航菜单",
+    "backToTop": "返回顶部",
+    "crtLabel": "CRT",
+    "crtTitle": "切换复古 CRT 显示器扫描线效果",
+    "onlineStatus": "在线 · 接受新项目",
+    "scrollTop": "顶部"
+  },
+  "languageModal": {
+    "title": "选择语言",
+    "subtitle": "选择您的地区与界面语言",
+    "searchPlaceholder": "搜索语言、国家或代码...",
+    "clearSearch": "清除搜索",
+    "resetFilters": "重置筛选",
+    "empty": "未找到匹配的语言或国家。",
+    "active": "当前",
+    "allContinents": "全部地区",
+    "continents": {
+      "europe": "欧洲",
+      "northAmerica": "北美洲",
+      "southAmerica": "南美洲",
+      "asia": "亚洲与中东",
+      "oceania": "大洋洲"
+    },
+    "statusReady": "点击任意卡片即可立即切换",
+    "statusLocales": "19 种语言 · 5 大洲",
+    "statusEsc": "按 Esc 关闭"
+  },
+  "welcome": {
+    "statusBanner": "在线 · 开放承接新项目",
+    "projects": "实战项目",
+    "experience": "开发经验(年)",
+    "libs": "常用库",
+    "frameworks": "核心框架",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "专注打造简洁现代的 Web 应用，让大胆的创意变为现实",
+    "role": "全栈 WEB 开发者",
+    "name": "Yuri Verbitsky",
+    "media": "通过下方社交媒体与我联系",
+    "statusHelp": "按 F1 查看帮助",
+    "statusSlide": "就绪",
+    "statusCpu": "CPU 使用率",
+    "restoreWindow": "恢复 portfolio.exe",
+    "helpTitle": "作品集帮助 (F1)",
+    "helpIntro": "欢迎访问 Yuri Verbitsky 的互动式 Win98 OS 作品集！",
+    "helpTips": "使用顶部栏浏览各个板块，可随时开关 CRT 复古效果，点击项目卡片查看技术栈，或一键切换 12 种语言。",
+    "helpClose": "知道了"
+  },
+  "fastLine": {
+    "design": "设计",
+    "wdev": "WEB开发",
+    "prog": "编程",
+    "ai": "人工智能",
+    "fuls": "全栈开发"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — 记事本",
+    "cardTwoTitle": "now_building.txt — 记事本",
+    "first": "四年前，我在大学第一次接触 Web 开发。起初我以为自己会走向游戏开发，但编写网站代码的乐趣让我彻底着迷。",
+    "second": "从那以后，我不断拓展技术视野：从最初的简单页面成长到完整的全栈生产级应用，持续探索优秀的架构与界面体验。",
+    "third": "目前我正在攻读第二个大学学位，不断实践前沿框架与工具，持续寻找让 Web 更快、更顺畅、更具记忆点的方法。"
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "点击任意项目查看详细介绍、技术栈与在线预览",
+    "viewDetails": "查看详情",
+    "openLive": "访问网站",
+    "currentSite": "当前网站",
+    "close": "关闭",
+    "techStack": "技术栈",
+    "prevPage": "上一页",
+    "nextPage": "下一页",
+    "prevProject": "上一个项目",
+    "nextProject": "下一个项目",
+    "pageLabel": "页码",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky 个人作品集",
+        "category": "个人作品集",
+        "description": "融合复古 Windows 98 与赛博朋克美学的个人作品集，基于 Next.js App Router、多语言国际化、Motion 动效与交互式 Win98 窗口构建。"
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky 艺术画廊",
+        "category": "艺术家作品与画廊",
+        "description": "为艺术家 Irina Verbitsky 打造的多语言在线作品集与画廊，拥有清晰的视觉层次与响应式布局。"
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV 图像工作室",
+        "category": "计算机视觉 Web 应用",
+        "description": "结合现代前端界面与 Python FastAPI + OpenCV 后端的实时图像处理全栈应用。"
+      },
+      "montagePortfolio": {
+        "title": "Skipper — 视频剪辑作品集",
+        "category": "创意作品集",
+        "description": "为视频剪辑师打造的动感展示网站，包含作品集锦、结构化亮点与流畅过渡动效。"
+      },
+      "happyStudio": {
+        "title": "HAPPY 摄影工作室",
+        "category": "商业网站",
+        "description": "现代摄影工作室网站，展示拍摄场地、视觉画廊、服务介绍与移动优先导航体验。"
+      },
+      "hotLook": {
+        "title": "HOT LOOK — 女装时尚商城",
+        "category": "电商 Web 应用",
+        "description": "在线时尚女装店面，具备系列目录浏览、响应式商品卡片与流畅的购物展示流程。"
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "对我而言，每个项目都不只是代码集合，而是创意化为可用产品的故事。我追求每个界面背后都有清晰的逻辑，而逻辑背后则是真正的易用体验。"
+  },
+  "skills": {
+    "title": "专业技能",
+    "windowTitle": "skills.sys",
+    "systemNote": "系统状态：可用于生产环境",
+    "categories": {
+      "frontend": "前端开发",
+      "languages": "语言",
+      "tools": "后端与工具"
+    }
+  },
+  "tabs": {
+    "frontend": "我负责构建应用的用户界面，打造快速、无障碍且富有视觉辨识度的体验。\n\n擅长使用 Next.js 和 React 设计清晰的组件架构，呈现流畅的交互效果。",
+    "languages": "这些语言构成了我技术栈的核心。每天用它们构建界面、编写可靠业务逻辑并交付可扩展的 Web 应用。\n\n我坚持使用严格 TypeScript 类型系统，提前规避错误并保持代码可维护性。",
+    "tools": "除前端之外，我还使用 NestJS 进行全栈开发，并熟练运用 Motion、Zustand 等现代 React 生态工具。\n\n稳健架构、顺滑动画与可预测状态管理相结合，助力端到端交付完整产品。"
+  },
+  "contacts": {
+    "title": "联系我",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — 发送邮件",
+    "statusReady": "准备发送",
+    "statusCheck": "请检查标红字段",
+    "statusSending": "正在发送...",
+    "form": {
+      "name": "您的姓名",
+      "namePlaceholder": "例如：林明",
+      "email": "电子邮箱",
+      "emailPlaceholder": "name@example.com",
+      "message": "留言内容",
+      "messagePlaceholder": "请介绍您的项目或合作想法...",
+      "submit": "发送消息",
+      "sending": "发送中..."
+    },
+    "errors": {
+      "name": "姓名需包含 2–50 个字符",
+      "email": "请输入有效的电子邮箱地址",
+      "message": "留言需为 10–1000 个字符（不含 HTML 标签）"
+    },
+    "alternative": "填写表单，或者...",
+    "social": "通过下方社交媒体直接联系我",
+    "copyEmail": "复制邮箱",
+    "copied": "已复制！",
+    "modal": {
+      "errorTitle": "错误",
+      "errorMessage": "发送前请正确填写所有必填项。",
+      "successTitle": "消息已就绪",
+      "successDelivered": "感谢留言！您的消息已成功发送，我会尽快回复。",
+      "successFallback": "消息已通过验证！直接邮件服务器尚未配置，点击下方按钮可通过您的邮件客户端立即发送。",
+      "openMailApp": "在邮件客户端打开",
+      "ok": "确定"
+    }
+  },
+  "footer": {
+    "developer": "开发：Yuri Verbitsky",
+    "design": "设计：Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}

@@ -1,0 +1,45 @@
+.crtBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  height: 36px;
+  min-width: auto;
+  padding: 0 0.65rem;
+  font-size: 0.84rem;
+  line-height: 1;
+  color: #111111;
+  text-shadow: none;
+  background: #c0c0c0;
+  white-space: nowrap;
+
+  @media (max-width: 600px) {
+    height: 32px;
+    padding: 0 0.5rem;
+    font-size: 0.74rem;
+  }
+}
+
+.crtOn {
+  background: #d8e6ff;
+  box-shadow:
+    inset -1px -1px #ffffff,
+    inset 1px 1px #0a0a0a,
+    inset -2px -2px #dfdfdf,
+    inset 2px 2px #808080;
+}
+
+.led {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #666666;
+  border: 1px solid #222222;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ledOn {
+  background: #00ff66;
+  box-shadow: 0 0 8px #00ff66;
+}

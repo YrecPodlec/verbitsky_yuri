@@ -1,35 +1,128 @@
 @use "styles/main" as *;
 @use "styles/_colors.scss" as *;
+@use "styles/_fonts.scss" as *;
 @import "98.css";
-body{
-  margin: 0;
-  padding: 0;
-  background-color: $background-color;
+
+@font-face {
+  font-family: 'Windows';
+  src: url('/fonts/W95FA.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
 }
-*{
-  font-family: Windows, sans-serif;
-  transition: all .3s ease-in-out;
+
+html {
   scroll-behavior: smooth;
-  scroll-margin-top: 120px;
-}
-input, textarea{
-  font-family: Windows, sans-serif;
-  resize: none;
-}
-textarea{
-  height: 12rem;
-}
-button{
-  padding: .5rem 1rem;
-  font-size: 1rem;
-  cursor: pointer;
-  font-family: Windows, sans-serif;
-  @media(max-width: 600px) {
-    padding: .5rem .5rem;
-    font-size: .7rem;
+  scroll-padding-top: 96px;
+
+  @media (max-width: 770px) {
+    scroll-padding-top: 72px;
   }
 }
-h1{
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0b12;
+  font-family: $font-retro;
+  letter-spacing: 0.08rem;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #ff0066;
+  color: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: $font-retro;
+}
+
+section[id],
+div[id] {
+  scroll-margin-top: 96px;
+
+  @media (max-width: 770px) {
+    scroll-margin-top: 72px;
+  }
+}
+
+input,
+textarea {
+  font-family: $font-retro;
+  resize: none;
+}
+
+textarea {
+  height: 11rem;
+}
+
+button,
+.win98-btn {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+  font-family: $font-retro;
+  letter-spacing: 0.06rem;
+  transition: transform 0.15s ease, filter 0.15s ease, background-color 0.15s ease;
+
+  @media (max-width: 600px) {
+    padding: 0.45rem 0.65rem;
+    font-size: 0.8rem;
+  }
+}
+
+.win98-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background: silver;
+  color: #111111;
+  text-decoration: none;
+  border: none;
+  border-radius: 0;
+  min-height: 23px;
+  line-height: 1.2;
+  user-select: none;
+  box-shadow:
+    inset -1px -1px #0a0a0a,
+    inset 1px 1px #ffffff,
+    inset -2px -2px #808080,
+    inset 2px 2px #dfdfdf;
+
+  &:hover {
+    filter: brightness(1.04);
+  }
+
+  &:active {
+    box-shadow:
+      inset -1px -1px #ffffff,
+      inset 1px 1px #0a0a0a,
+      inset -2px -2px #dfdfdf,
+      inset 2px 2px #808080;
+    transform: translate(1px, 1px);
+  }
+
+  &:focus-visible {
+    outline: 1px dotted #000000;
+    outline-offset: -4px;
+  }
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #00ffff;
+  outline-offset: 2px;
+}
+
+h1 {
   font-size: 4rem;
   margin: 0;
   @media (max-width: 1025px) {
@@ -39,66 +132,96 @@ h1{
     font-size: 2rem;
   }
   @media (max-width: 640px) {
-    font-size: 1rem;
+    font-size: 1.5rem;
   }
 }
-a{
+
+a {
   text-decoration: none;
-  color: black;
+  color: inherit;
 }
-.title-bar-text{
-  letter-spacing: .125rem;
-  @media(max-width: 640px) {
-    font-size: .7rem;
+
+.title-bar-text {
+  letter-spacing: 0.08rem;
+  @media (max-width: 640px) {
+    font-size: 0.75rem;
     font-weight: normal;
   }
 }
-.title-bar-controls{
-  @media(max-width: 640px) {
-    scale: .8;
+
+.title-bar-controls {
+  @media (max-width: 640px) {
+    transform: scale(0.9);
+    transform-origin: right center;
   }
 }
-.title-bar-white{
-  border-left: 4px solid #C0C0C0;    // базовая светлая рамка
-  border-right: 4px solid #C0C0C0;    // базовая светлая рамка
-  border-top: 0 solid #C0C0C0;    // базовая светлая рамка
-  border-bottom: 0 solid #C0C0C0;    // базовая светлая рамка
-  font-family: Windows, sans-serif;
+
+.title-bar-white {
+  border-left: 4px solid #c0c0c0;
+  border-right: 4px solid #c0c0c0;
+  border-top: 0 solid #c0c0c0;
+  border-bottom: 0 solid #c0c0c0;
+  font-family: $font-retro;
   font-size: 1rem;
   font-weight: normal;
-  background: $windows-blue;
-  .title-bar-text{
+  background: linear-gradient(90deg, $windows-blue 0%, #1084d0 100%);
+
+  .title-bar-text {
     font-weight: normal;
   }
 }
+
 .window-body-white {
   margin: 0;
   background-color: white;
-  border: 4px solid #C0C0C0;    // базовая светлая рамка
-  padding: .5rem;
+  border: 4px solid #c0c0c0;
+  padding: 0.75rem;
   box-shadow:
-          -1px -1px 0px 0px rgba(255, 255, 255) inset,
-          1px  1px 0px 0px #808080 inset,
-          -2px -2px 0px 0px #C1C1C1 inset,
-          2px  2px 0px 0px black inset;
-  @media(max-width: 600px) {
-    border: 1px solid #C0C0C0;
+    -1px -1px 0 0 rgba(255, 255, 255) inset,
+    1px 1px 0 0 #808080 inset,
+    -2px -2px 0 0 #c1c1c1 inset,
+    2px 2px 0 0 black inset;
+
+  @media (max-width: 600px) {
+    border: 2px solid #c0c0c0;
+    padding: 0.5rem;
   }
 }
-.window-white{
+
+.window-white {
   color: black;
   box-shadow:
-          1px 1px 0 0 white inset,
-          -2px  -2px 0px 0px #7F7F7F inset,
-          2px 2px 0px 0px #DFDFDF inset,
-          1px  1px 0px 0px black;
+    1px 1px 0 0 white inset,
+    -2px -2px 0 0 #7f7f7f inset,
+    2px 2px 0 0 #dfdfdf inset,
+    1px 1px 0 0 black;
 }
-main{
+
+main {
   display: flex;
   flex-direction: column;
-  gap: 10rem;
-  overflow: hidden;
-  @media(max-width: 640px) {
-    gap: 2rem;
+  gap: 8rem;
+  overflow-x: clip;
+
+  @media (max-width: 780px) {
+    gap: 5rem;
+  }
+
+  @media (max-width: 640px) {
+    gap: 3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

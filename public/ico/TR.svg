@@ -1,0 +1,10 @@
+<svg width="21" height="15" viewBox="0 0 21 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+<clipPath id="c_tr"><rect width="21" height="15" rx="2" fill="white"/></clipPath>
+<g clip-path="url(#c_tr)">
+  <rect width="21" height="15" fill="#E30A17"/>
+  <circle cx="8.5" cy="7.5" r="3.6" fill="#FFFFFF"/>
+  <circle cx="9.6" cy="7.5" r="2.9" fill="#E30A17"/>
+  <polygon points="13.2,6.1 13.6,7.2 14.8,7.2 13.8,7.9 14.2,9 13.2,8.3 12.2,9 12.6,7.9 11.6,7.2 12.8,7.2" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="20" height="14" rx="1.5" stroke="black" stroke-opacity="0.1"/>
+</g>
+</svg>

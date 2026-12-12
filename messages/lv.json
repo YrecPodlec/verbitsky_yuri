@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | Fullstack Tīmekļa Izstrādātājs",
+    "description": "Yuri Verbitsky portfolio — Fullstack tīmekļa izstrādātājs, kurš veido ātras, tīras un izteiksmīgas tīmekļa lietotnes ar Next.js, React, NestJS un TypeScript."
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Tiek palaists Yuri Verbitsky portfolio...",
+    "skip": "Noklikšķiniet vai nospiediet Esc, lai izlaistu"
+  },
+  "navbar": {
+    "about": "PAR MANI",
+    "projects": "PROJEKTI",
+    "skills": "PRASMES",
+    "contacts": "KONTAKTI",
+    "more": "VAIRĀK",
+    "language": "VALODA",
+    "openMenu": "Atvērt navigācijas izvēlni",
+    "closeMenu": "Aizvērt navigācijas izvēlni",
+    "backToTop": "Uz augšu",
+    "crtLabel": "CRT",
+    "crtTitle": "Pārslēgt retro CRT monitora efektu",
+    "onlineStatus": "Tiešsaistē · Atvērts projektiem",
+    "scrollTop": "AUGŠA"
+  },
+  "languageModal": {
+    "title": "IZVĒLIETIES VALODU",
+    "subtitle": "Izvēlieties reģionu un saskarnes valodu",
+    "searchPlaceholder": "Meklēt valodu, valsti vai kodu...",
+    "clearSearch": "Notīrīt meklēšanu",
+    "resetFilters": "Atiestatīt filtrus",
+    "empty": "Netika atrasta neviena atbilstoša valoda vai valsts.",
+    "active": "AKTĪVA",
+    "allContinents": "Visi reģioni",
+    "continents": {
+      "europe": "Eiropa",
+      "northAmerica": "Ziemeļamerika",
+      "southAmerica": "Dienvidamerika",
+      "asia": "Āzija un Tuvie Austrumi",
+      "oceania": "Okeānija"
+    },
+    "statusReady": "Noklikšķiniet uz kartītes, lai pārslēgtu uzreiz",
+    "statusLocales": "19 valodas · 5 kontinenti",
+    "statusEsc": "Esc — aizvērt"
+  },
+  "welcome": {
+    "statusBanner": "TIEŠSAISTĒ · PIEEJAMS JAUNIEM PROJEKTIEM",
+    "projects": "Reāli projekti",
+    "experience": "Gadi pieredzes",
+    "libs": "Bibliotēkas",
+    "frameworks": "Ietvari",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "Es veidoju tīras un modernas tīmekļa lietotnes, kas pārvērš drosmīgas idejas realitātē",
+    "role": "FULLSTACK TĪMEKĻA IZSTRĀDĀTĀJS",
+    "name": "Yuri Verbitsky",
+    "media": "Atrodiet mani sociālajos tīklos — saites zemāk",
+    "statusHelp": "Nospiediet F1 palīdzībai",
+    "statusSlide": "Gatavs",
+    "statusCpu": "CPU noslodze",
+    "restoreWindow": "Atjaunot portfolio.exe",
+    "helpTitle": "Portfolio palīdzība (F1)",
+    "helpIntro": "Laipni lūgti Yuri Verbitsky interaktīvajā Win98 OS portfolio!",
+    "helpTips": "Izmantojiet augšējo joslu navigācijai, ieslēdziet vai izslēdziet CRT efektu, noklikšķiniet uz projektiem detalizētai informācijai vai uzreiz nomainiet valodu.",
+    "helpClose": "Sapratu"
+  },
+  "fastLine": {
+    "design": "DIZAINS",
+    "wdev": "WEB IZSTRĀDE",
+    "prog": "PROGRAMMĒŠANA",
+    "ai": "MI",
+    "fuls": "FULLSTACK"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — Piezīmes",
+    "cardTwoTitle": "now_building.txt — Piezīmes",
+    "first": "Pirms četriem gadiem universitātē pirmo reizi izmēģināju tīmekļa izstrādi. Godīgi sakot, toreiz domāju par spēļu izstrādi, taču mājaslapu programmēšana mani negaidīti aizrāva.",
+    "second": "Kopš tā laika nepārtraukti paplašinu redzesloku — no pirmajām vienkāršajām lapām līdz pilnvērtīgām fullstack lietotnēm ar modernām arhitektūrām.",
+    "third": "Pašlaik studēju savā otrajā universitātē, testēju mūsdienīgus ietvarus un rīkus, un pastāvīgi meklēju jaunus veidus, kā padarīt tīmekli ātrāku un ērtāku."
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "Noklikšķiniet uz projekta, lai skatītu aprakstu, tehnoloģijas un saiti",
+    "viewDetails": "Detaļas",
+    "openLive": "Atvērt vietni",
+    "currentSite": "Pašreizējā vietne",
+    "close": "Aizvērt",
+    "techStack": "Tehnoloģijas",
+    "prevPage": "Iepriekšējā lapa",
+    "nextPage": "Nākamā lapa",
+    "prevProject": "Iepriekšējais projekts",
+    "nextProject": "Nākamais projekts",
+    "pageLabel": "Lapa",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky Portfolio",
+        "category": "Personīgais portfolio",
+        "description": "Retro Windows 98 un kiberpanka stila personīgais portfolio, veidots ar Next.js App Router, daudzvalodu atbalstu, Motion animācijām un Win98 logiem."
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky Mākslas Galerija",
+        "category": "Mākslinieces portfolio un galerija",
+        "description": "Daudzvalodu tiešsaistes portfolio un mākslas darbu galerija māksliniecei Irinai Verbitsky ar skaidru vizuālo struktūru."
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "Datorredzes tīmekļa lietotne",
+        "description": "Fullstack attēlu apstrādes tīmekļa lietotne, kas apvieno modernu saskarni ar Python FastAPI + OpenCV aizmugursistēmu."
+      },
+      "montagePortfolio": {
+        "title": "Skipper — Video Montāžas Portfolio",
+        "category": "Radošais portfolio",
+        "description": "Dinamiska vietne video montāžas speciālistam ar darbu izlasi un plūdenām pārejām mediju saturam."
+      },
+      "happyStudio": {
+        "title": "Fotostudija HAPPY",
+        "category": "Komerciāla vietne",
+        "description": "Moderna fotostudijas vietne ar zāļu prezentāciju, galerijām, pakalpojumiem un mobilajām ierīcēm pielāgotu navigāciju."
+      },
+      "hotLook": {
+        "title": "HOT LOOK — Sieviešu Apģērbu Veikals",
+        "category": "E-komercijas lietotne",
+        "description": "Tiešsaistes modes veikals ar kolekciju katalogu, responsīvām preču kartītēm un ērtu pārlūkošanu."
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "Man katrs projekts nav tikai kods — tas ir stāsts par to, kā ideja pārtop strādājošā produktā. Tiecos pēc skaidras loģikas aiz katras saskarnes un īsta ērtuma lietotājam."
+  },
+  "skills": {
+    "title": "PRASMES",
+    "windowTitle": "skills.sys",
+    "systemNote": "Sistēmas statuss: gatavs produkcijai",
+    "categories": {
+      "frontend": "Frontend",
+      "languages": "Valodas",
+      "tools": "Backend un rīki"
+    }
+  },
+  "tabs": {
+    "frontend": "Es veidoju lietotņu lietotāja saskarni — ātru, pieejamu un vizuāli izteiksmīgu.\n\nMan patīk projektēt tīru komponentu arhitektūru ar Next.js un React, nodrošinot plūdenu pieredzi.",
+    "languages": "Šīs valodas ir mana tehnoloģiju steka pamats. Ikdienā tās izmantoju saskarnēm, uzticamai loģikai un mērogojamām lietotnēm.\n\nIzvēlos stingru TypeScript tipizāciju, lai kļūdas atklātu savlaicīgi.",
+    "tools": "Papildus frontend strādāju fullstack līmenī ar NestJS un moderniem React rīkiem, piemēram, Motion un Zustand.\n\nStingra arhitektūra un plūdenas animācijas palīdz nogādāt produktus līdz pilnīgai gatavībai."
+  },
+  "contacts": {
+    "title": "KONTAKTI",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — Jauna ziņa",
+    "statusReady": "Gatavs nosūtīšanai",
+    "statusCheck": "Pārbaudiet atzīmētos laukus",
+    "statusSending": "Nosūta...",
+    "form": {
+      "name": "JŪSU VĀRDS",
+      "namePlaceholder": "piem. Jānis Bērziņš",
+      "email": "E-PASTS",
+      "emailPlaceholder": "vards@piemers.lv",
+      "message": "JŪSU ZIŅA",
+      "messagePlaceholder": "Pastāstiet par savu projektu vai ideju...",
+      "submit": "NOSŪTĪT ZIŅU",
+      "sending": "NOSŪTA..."
+    },
+    "errors": {
+      "name": "Vārdam jābūt no 2 līdz 50 burtiem",
+      "email": "Lūdzu, ievadiet derīgu e-pasta adresi",
+      "message": "Ziņai jābūt no 10 līdz 1000 rakstzīmēm (bez HTML)"
+    },
+    "alternative": "Aizpildiet formu vai...",
+    "social": "Sazinieties ar mani sociālajos tīklos zemāk",
+    "copyEmail": "Kopēt e-pastu",
+    "copied": "Nokopēts!",
+    "modal": {
+      "errorTitle": "KĻŪDA",
+      "errorMessage": "Pirms nosūtīšanas pareizi aizpildiet visus laukus.",
+      "successTitle": "ZIŅA GATAVA",
+      "successDelivered": "Paldies! Jūsu ziņa ir veiksmīgi nosūtīta. Drīz atbildēšu.",
+      "successFallback": "Ziņa pārbaudīta! Tiešais pasta serveris vēl nav iestatīts — noklikšķiniet zemāk, lai nosūtītu ar savu e-pasta lietotni.",
+      "openMailApp": "Atvērt e-pasta lietotnē",
+      "ok": "LABI"
+    }
+  },
+  "footer": {
+    "developer": "Izstrāde: Yuri Verbitsky",
+    "design": "Dizains: Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}

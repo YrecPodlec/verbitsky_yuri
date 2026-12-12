@@ -1,46 +1,95 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import Image from "next/image"; // ← добавили импорт
+import { useCallback, useEffect, useState } from "react";
+import Image from "next/image";
+import { useTranslations } from "next-intl";
 import styles from "./preloader.module.scss";
 
+const STORAGE_KEY = "yv_win98_boot_seen";
+
 export default function Win98Preloader() {
+    const t = useTranslations("preloader");
     const [progress, setProgress] = useState(0);
-    const [isLoading, setIsLoading] = useState(true);
+    const [isVisible, setIsVisible] = useState(false);
+    const [isFading, setIsFading] = useState(false);
 
-    useEffect(() => {
-        const timer = setInterval(() => {
-            setProgress((prev) => {
-                if (prev >= 100) {
-                    clearInterval(timer);
-                    setTimeout(() => setIsLoading(false), 100);
-                    return 100;
-                }
-                return Math.min(prev + 1.8, 100);
-            });
-        }, 20);
-
-        return () => clearInterval(timer);
+    const dismiss = useCallback(() => {
+        setIsFading(true);
+        try {
+            sessionStorage.setItem(STORAGE_KEY, "1");
+        } catch {
+            // ignore storage errors in restricted contexts
+        }
+        window.setTimeout(() => {
+            setIsVisible(false);
+        }, 220);
     }, []);
 
-    if (!isLoading) return null;
+    useEffect(() => {
+        try {
+            const alreadySeen = sessionStorage.getItem(STORAGE_KEY) === "1";
+            const prefersReduced =
+                typeof window !== "undefined" &&
+                window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+            if (alreadySeen || prefersReduced) {
+                return;
+            }
+        } catch {
+            return;
+        }
+
+        setIsVisible(true);
+
+        const timer = window.setInterval(() => {
+            setProgress((prev) => {
+                if (prev >= 100) {
+                    window.clearInterval(timer);
+                    window.setTimeout(dismiss, 140);
+                    return 100;
+                }
+                return Math.min(prev + 4, 100);
+            });
+        }, 28);
+
+        const handleKeyDown = (e: KeyboardEvent) => {
+            if (e.key === "Escape") {
+                window.clearInterval(timer);
+                dismiss();
+            }
+        };
+
+        window.addEventListener("keydown", handleKeyDown);
+        return () => {
+            window.clearInterval(timer);
+            window.removeEventListener("keydown", handleKeyDown);
+        };
+    }, [dismiss]);
+
+    if (!isVisible) return null;
+
+    const currentYear = new Date().getFullYear();
 
     return (
-        <div className={styles.preloader}>
+        <div
+            className={`${styles.preloader} ${isFading ? styles.fading : ""}`}
+            onClick={dismiss}
+            role="status"
+            aria-live="polite"
+        >
             <div className={styles.logo}>
                 <Image
-                    src="https://win98icons.alexmeub.com/icons/png/windows-0.png"
+                    src="/ico/win98.svg"
                     alt="Windows 98"
-                    width={48}
-                    height={48}
-                    priority={true}
-                    unoptimized={true}
+                    width={112}
+                    height={112}
+                    priority
                 />
             </div>
 
             <div className={styles.text}>
-                <p className={styles.title}>MICROSOFT WINDOWS 98</p>
-                <p className={styles.subtitle}>Starting up...</p>
+                <p className={styles.title}>{t("title")}</p>
+                <p className={styles.subtitle}>{t("subtitle")}</p>
             </div>
 
             <div className={styles.progressContainer}>
@@ -50,7 +99,8 @@ export default function Win98Preloader() {
                 />
             </div>
 
-            <p className={styles.copyright}>© Yuri Verbitsky 2025</p>
+            <p className={styles.skipHint}>{t("skip")}</p>
+            <p className={styles.copyright}>© Yuri Verbitsky 2025–{currentYear}</p>
         </div>
     );
 }

@@ -1,37 +1,61 @@
-export const dataProjects = [
+export type ProjectId =
+    | "yuriPortfolio"
+    | "irinaArt"
+    | "fastApiOpencv"
+    | "montagePortfolio"
+    | "happyStudio"
+    | "hotLook";
+
+export interface ProjectItem {
+    id: ProjectId;
+    photo: string;
+    href: string;
+    stack: string[];
+    isCurrentSite?: boolean;
+}
+
+export const dataProjects: ProjectItem[] = [
     {
-        title: "Yuri Verbitsky Web App",
+        id: "yuriPortfolio",
         photo: "/project1.png",
-        href: "https://verbitsky-yuri.vercel.app/en"
+        href: "https://verbitsky-yuri.vercel.app/en",
+        stack: ["Next.js", "TypeScript", "next-intl", "SCSS", "Motion", "98.css"],
+        isCurrentSite: true,
     },
     {
-        title: "Irina Verbitsky Web App",
+        id: "irinaArt",
         photo: "/project2.png",
-        href: "https://www.verbitsky-art.com/ru"
+        href: "https://www.verbitsky-art.com/ru",
+        stack: ["Next.js", "React", "TypeScript", "i18n", "Responsive UI"],
     },
     {
-        title: "FastAPI OpenCV Project",
+        id: "fastApiOpencv",
         photo: "/project3.png",
-        href: "https://image-kosyga.vercel.app/"
+        href: "https://image-kosyga.vercel.app/",
+        stack: ["Next.js", "TypeScript", "FastAPI", "Python", "OpenCV"],
     },
     {
-        title: "Montage Portfolio",
+        id: "montagePortfolio",
         photo: "/project4.png",
-        href: "https://portfolio-skipper.vercel.app/"
+        href: "https://portfolio-skipper.vercel.app/",
+        stack: ["Next.js", "React", "Motion", "SCSS"],
     },
+    // Kept commented out per local workspace change:
+    // {
+    //     title: "Product Designer Portfolio",
+    //     photo: "/project5.png",
+    //     href: "https://sofiana.vercel.app/"
+    // },
     {
-        title: "Product Designer Portfolio",
-        photo: "/project5.png",
-        href: "https://sofiana.vercel.app/"
-    },
-    {
-        title: `Photo Studio ${"HAPPY"}`,
+        id: "happyStudio",
         photo: "/project6.png",
-        href: "https://happy-studio-verbitsky.vercel.app/"
+        href: "https://happy-studio-verbitsky.vercel.app/",
+        stack: ["Next.js", "TypeScript", "SCSS", "Responsive Design"],
     },
     {
-        title: `Woman clothe shop ${"HOT LOOK"}`,
+        id: "hotLook",
         photo: "/project7.png",
-        href: "https://hot-look-client.vercel.app/"
+        href: "https://hot-look-client.vercel.app/",
+        stack: ["Next.js", "React", "TypeScript", "Zustand", "E-Commerce"],
     },
-]
+];

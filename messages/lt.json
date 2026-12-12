@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | Fullstack Web Kūrėjas",
+    "description": "Yuri Verbitsky portfolio — Fullstack žiniatinklio kūrėjas, kuriantis greitas, švarias ir išraiškingas žiniatinklio programas su Next.js, React, NestJS ir TypeScript."
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Paleidžiamas Yuri Verbitsky portfolio...",
+    "skip": "Spustelėkite arba paspauskite Esc, kad praleistumėte"
+  },
+  "navbar": {
+    "about": "APIE MANE",
+    "projects": "PROJEKTAI",
+    "skills": "ĮGŪDŽIAI",
+    "contacts": "KONTAKTAI",
+    "more": "DAUGIAU",
+    "language": "KALBA",
+    "openMenu": "Atidaryti navigacijos meniu",
+    "closeMenu": "Uždaryti navigacijos meniu",
+    "backToTop": "Į viršų",
+    "crtLabel": "CRT",
+    "crtTitle": "Perjungti retro CRT monitoriaus efektą",
+    "onlineStatus": "Prisijungęs · Atviras projektams",
+    "scrollTop": "VIRŠUS"
+  },
+  "languageModal": {
+    "title": "PASIRINKITE KALBĄ",
+    "subtitle": "Pasirinkite regioną ir sąsajos kalbą",
+    "searchPlaceholder": "Ieškoti kalbos, šalies arba kodo...",
+    "clearSearch": "Išvalyti paiešką",
+    "resetFilters": "Atstatyti filtrus",
+    "empty": "Atitinkančių kalbų ar šalių nerasta.",
+    "active": "AKTYVI",
+    "allContinents": "Visi regionai",
+    "continents": {
+      "europe": "Europa",
+      "northAmerica": "Šiaurės Amerika",
+      "southAmerica": "Pietų Amerika",
+      "asia": "Azija ir Artimieji Rytai",
+      "oceania": "Okeanija"
+    },
+    "statusReady": "Spustelėkite kortelę, kad pakeistumėte iš karto",
+    "statusLocales": "19 kalbų · 5 žemynai",
+    "statusEsc": "Esc — uždaryti"
+  },
+  "welcome": {
+    "statusBanner": "PRISIJUNGĘS · ATVIRAS NAUJIEMS PROJEKTAMS",
+    "projects": "Realūs projektai",
+    "experience": "Metai patirties",
+    "libs": "Bibliotekos",
+    "frameworks": "Karkasai",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "Kuriu švarias ir modernias žiniatinklio programas, kurios paverčia drąsias idėjas realybe",
+    "role": "FULLSTACK WEB KŪRĖJAS",
+    "name": "Yuri Verbitsky",
+    "media": "Raskite mane socialiniuose tinkluose — nuorodos žemiau",
+    "statusHelp": "Paspauskite F1 pagalbai",
+    "statusSlide": "Paruošta",
+    "statusCpu": "CPU apkrova",
+    "restoreWindow": "Atkurti portfolio.exe",
+    "helpTitle": "Portfolio pagalba (F1)",
+    "helpIntro": "Sveiki atvykę į interaktyvų Yuri Verbitsky Win98 OS portfolio!",
+    "helpTips": "Naudokite viršutinę juostą navigacijai, bet kada perjunkite CRT efektą, spustelėkite projektus jų technologijoms peržiūrėti arba akimirksniu pakeiskite kalbą.",
+    "helpClose": "Supratau"
+  },
+  "fastLine": {
+    "design": "DIZAINAS",
+    "wdev": "WEB KŪRIMAS",
+    "prog": "PROGRAMAVIMAS",
+    "ai": "DI",
+    "fuls": "FULLSTACK"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — Užrašinė",
+    "cardTwoTitle": "now_building.txt — Užrašinė",
+    "first": "Prieš ketverius metus universitete pirmą kartą išbandžiau žiniatinklio kūrimą. Atvirai pasakius, tuomet maniau, kad eisiu į žaidimų kūrimą, bet svetainių programavimas netikėtai įtraukė.",
+    "second": "Nuo tada nuolat plečiu akiratį: nuo pirmųjų paprastų puslapių iki pilnų fullstack aplikacijų, tyrinėdamas modernias architektūras ir sąsajas.",
+    "third": "Šiuo metu studijuoju antrame universitete, testuoju naujausius karkasus bei įrankius ir nuolat ieškau būdų, kaip padaryti žiniatinklį greitesnį ir įsimintinesnį."
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "Spustelėkite projektą, kad pamatytumėte aprašymą, technologijas ir nuorodą",
+    "viewDetails": "Detaliau",
+    "openLive": "Atidaryti svetainę",
+    "currentSite": "Dabartinė svetainė",
+    "close": "Uždaryti",
+    "techStack": "Technologijos",
+    "prevPage": "Ankstesnis puslapis",
+    "nextPage": "Kitas puslapis",
+    "prevProject": "Ankstesnis projektas",
+    "nextProject": "Kitas projektas",
+    "pageLabel": "Puslapis",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky Portfolio",
+        "category": "Asmeninis portfolio",
+        "description": "Retro Windows 98 ir kiberpanko estetikos asmeninis portfolio, sukurtas su Next.js App Router, daugiakalbe lokalizacija, Motion animacijomis ir Win98 langais."
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky Meno Galerija",
+        "category": "Menininkės portfolio ir galerija",
+        "description": "Daugiakalbis menininkės Irinos Verbitsky internetinis portfolio ir kūrinių galerija su aiškia vizualine hierarchija."
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "Kompiuterinės regos programa",
+        "description": "Fullstack vaizdų apdorojimo žiniatinklio programa, jungianti modernią sąsają su Python FastAPI + OpenCV serveriu."
+      },
+      "montagePortfolio": {
+        "title": "Skipper — Vaizdo Montažo Portfolio",
+        "category": "Kūrybinis portfolio",
+        "description": "Dinamiška svetainė vaizdo montuotojui su darbų pristatymu ir sklandžiais perėjimais medijos turiniui."
+      },
+      "happyStudio": {
+        "title": "Fotostudija HAPPY",
+        "category": "Komercinė svetainė",
+        "description": "Moderni fotostudijos svetainė su salių pristatymu, galerijomis, paslaugomis ir patogia mobiliąja navigacija."
+      },
+      "hotLook": {
+        "title": "HOT LOOK — Moteriškų Drabužių Parduotuvė",
+        "category": "El. prekybos programa",
+        "description": "Internetinė mados parduotuvė su kolekcijų katalogu, adaptyviomis prekių kortelėmis ir patogiu naršymu."
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "Man kiekvienas projektas nėra tik kodas — tai istorija, kaip idėja virsta veikiančiu produktu. Siekiu aiškios logikos už kiekvienos sąsajos ir tikro patogumo vartotojui."
+  },
+  "skills": {
+    "title": "ĮGŪDŽIAI",
+    "windowTitle": "skills.sys",
+    "systemNote": "Sistemos būsena: paruošta gamybai",
+    "categories": {
+      "frontend": "Frontend",
+      "languages": "Kalbos",
+      "tools": "Backend ir įrankiai"
+    }
+  },
+  "tabs": {
+    "frontend": "Kuriu vartotojui matomą programų dalį — greitas, prieinamas ir vizualiai išskirtines sąsajas.\n\nMėgstu projektuoti švarią komponentų architektūrą su Next.js ir React.",
+    "languages": "Šios kalbos sudaro mano technologijų pagrindą. Kasdien jas naudoju sąsajoms, patikimai verslo logikai ir keičiamo dydžio programoms kurti.\n\nRenkuosi griežtą TypeScript tipizavimą, kad klaidų išvengčiau anksti.",
+    "tools": "Be frontend, dirbu fullstack lygiu su NestJS ir moderniais React įrankiais, tokiais kaip Motion ir Zustand.\n\nTvirta architektūra ir sklandžios animacijos padeda pristatyti pilnus produktus."
+  },
+  "contacts": {
+    "title": "KONTAKTAI",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — Nauja žinutė",
+    "statusReady": "Paruošta siųsti",
+    "statusCheck": "Patikrinkite pažymėtus laukus",
+    "statusSending": "Siunčiama...",
+    "form": {
+      "name": "JŪSŲ VARDAS",
+      "namePlaceholder": "pvz. Tomas Kazlauskas",
+      "email": "EL. PAŠTAS",
+      "emailPlaceholder": "vardas@pavyzdys.lt",
+      "message": "JŪSŲ ŽINUTĖ",
+      "messagePlaceholder": "Papasakokite apie savo projektą ar idėją...",
+      "submit": "SIŲSTI ŽINUTĘ",
+      "sending": "SIUNČIAMA..."
+    },
+    "errors": {
+      "name": "Vardą turi sudaryti 2–50 raidžių",
+      "email": "Įveskite teisingą el. pašto adresą",
+      "message": "Žinutė turi būti 10–1000 simbolių ilgio (be HTML)"
+    },
+    "alternative": "Užpildykite formą arba...",
+    "social": "Susisiekite per socialinius tinklus žemiau",
+    "copyEmail": "Kopijuoti el. paštą",
+    "copied": "Nukopijuota!",
+    "modal": {
+      "errorTitle": "KLAIDA",
+      "errorMessage": "Prieš siųsdami teisingai užpildykite visus laukus.",
+      "successTitle": "ŽINUTĖ PARUOŠTA",
+      "successDelivered": "Ačiū! Jūsų žinutė sėkmingai išsiųsta. Greitai susisieksiu.",
+      "successFallback": "Žinutė patikrinta! Tiesioginis pašto serveris dar nesukonfigūruotas — spustelėkite žemiau ir išsiųskite per savo pašto programą.",
+      "openMailApp": "Atidaryti pašto programoje",
+      "ok": "GERAI"
+    }
+  },
+  "footer": {
+    "developer": "Kūrimas: Yuri Verbitsky",
+    "design": "Dizainas: Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}

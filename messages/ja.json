@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | フルスタック Web 開発者",
+    "description": "Yuri Verbitsky のポートフォリオ — Next.js、React、NestJS、TypeScript を使って高速で洗練された Web アプリケーションを制作するフルスタック開発者。"
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Yuri Verbitsky ポートフォリオを起動中...",
+    "skip": "クリックまたは Esc キーでスキップ"
+  },
+  "navbar": {
+    "about": "自己紹介",
+    "projects": "プロジェクト",
+    "skills": "スキル",
+    "contacts": "お問い合わせ",
+    "more": "詳細を見る",
+    "language": "言語",
+    "openMenu": "ナビゲーションメニューを開く",
+    "closeMenu": "ナビゲーションメニューを閉じる",
+    "backToTop": "トップへ戻る",
+    "crtLabel": "CRT",
+    "crtTitle": "レトロ CRT モニター効果を切り替え",
+    "onlineStatus": "オンライン · 案件受付中",
+    "scrollTop": "トップ"
+  },
+  "languageModal": {
+    "title": "言語を選択",
+    "subtitle": "地域と表示言語を選択してください",
+    "searchPlaceholder": "言語・国・コードで検索...",
+    "clearSearch": "検索をクリア",
+    "resetFilters": "フィルターをリセット",
+    "empty": "一致する言語や国が見つかりませんでした。",
+    "active": "選択中",
+    "allContinents": "すべての地域",
+    "continents": {
+      "europe": "ヨーロッパ",
+      "northAmerica": "北アメリカ",
+      "southAmerica": "南アメリカ",
+      "asia": "アジア・中東",
+      "oceania": "オセアニア"
+    },
+    "statusReady": "カードをクリックすると即座に切り替わります",
+    "statusLocales": "19 言語 · 5 大陸",
+    "statusEsc": "Esc で閉じる"
+  },
+  "welcome": {
+    "statusBanner": "オンライン · 新規プロジェクト受付中",
+    "projects": "制作実績",
+    "experience": "経験年数",
+    "libs": "ライブラリ",
+    "frameworks": "フレームワーク",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "アイデアを形にする、クリーンでモダンな Web アプリを制作しています",
+    "role": "フルスタック WEB 開発者",
+    "name": "Yuri Verbitsky",
+    "media": "SNS でもつながりましょう — 下のリンクからどうぞ",
+    "statusHelp": "F1 キーでヘルプを表示",
+    "statusSlide": "準備完了",
+    "statusCpu": "CPU 使用率",
+    "restoreWindow": "portfolio.exe を復元",
+    "helpTitle": "ポートフォリオ ヘルプ (F1)",
+    "helpIntro": "Yuri Verbitsky のインタラクティブ Win98 OS ポートフォリオへようこそ！",
+    "helpTips": "上部バーから各セクションへ移動でき、CRT 効果のオン/オフ切替やプロジェクトの技術スタック確認、12言語の即時切替が可能です。",
+    "helpClose": "了解"
+  },
+  "fastLine": {
+    "design": "デザイン",
+    "wdev": "WEB開発",
+    "prog": "プログラミング",
+    "ai": "AI",
+    "fuls": "フルスタック"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — メモ帳",
+    "cardTwoTitle": "now_building.txt — メモ帳",
+    "first": "4年前、大学で初めて Web 開発に触れました。当時はゲーム開発に進むと思っていましたが、Web サイトを作る楽しさに一気に引き込まれました。",
+    "second": "それ以来、シンプルなページから本格的なフルスタック Web アプリへと視野を広げ、さまざまな設計手法や UI 表現を探求し続けています。",
+    "third": "現在は2つ目の大学で学びながら最新のフレームワークやツールを検証し、より速く、使いやすく、記憶に残る Web 体験を追求しています。"
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "プロジェクトをクリックして詳細・技術スタック・ライブリンクを確認",
+    "viewDetails": "詳細",
+    "openLive": "サイトを開く",
+    "currentSite": "現在のサイト",
+    "close": "閉じる",
+    "techStack": "使用技術",
+    "prevPage": "前のページ",
+    "nextPage": "次のページ",
+    "prevProject": "前のプロジェクト",
+    "nextProject": "次のプロジェクト",
+    "pageLabel": "ページ",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky ポートフォリオ",
+        "category": "個人ポートフォリオ",
+        "description": "レトロ Windows 98 とサイバーパンクを融合させた個人ポートフォリオ。Next.js App Router、多言語対応、Motion アニメーション、対話型 Win98 ウィンドウを実装。"
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky アートギャラリー",
+        "category": "アーティスト・ギャラリー",
+        "description": "アーティスト Irina Verbitsky のための多言語オンラインギャラリー。作品を引き立てる明確な視覚設計とレスポンシブ構成。"
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "コンピュータビジョン Web アプリ",
+        "description": "モダンなフロントエンドと Python FastAPI + OpenCV バックエンドを組み合わせたリアルタイム画像処理フルスタックアプリ。"
+      },
+      "montagePortfolio": {
+        "title": "Skipper — 映像編集ポートフォリオ",
+        "category": "クリエイティブ・ポートフォリオ",
+        "description": "映像編集者のためのダイナミックなショーケースサイト。リール映像とプロジェクトを滑らかなトランジションで表現。"
+      },
+      "happyStudio": {
+        "title": "フォトスタジオ HAPPY",
+        "category": "商用ウェブサイト",
+        "description": "スタジオ空間紹介、ギャラリー、サービス案内、モバイル最適化ナビゲーションを備えたモダンな写真スタジオサイト。"
+      },
+      "hotLook": {
+        "title": "HOT LOOK — レディースファッションストア",
+        "category": "EC ウェブアプリ",
+        "description": "コレクションカタログ、レスポンシブな商品カード、スムーズな閲覧体験を備えたオンラインファッションストア。"
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "私にとってすべてのプロジェクトは単なるコードではなく、アイデアが動くプロダクトへ変わる物語です。インターフェースの背後に明確なロジックを、ロジックの背後に心地よい使いやすさを追求しています。"
+  },
+  "skills": {
+    "title": "スキル",
+    "windowTitle": "skills.sys",
+    "systemNote": "システム状態：本番投入可能",
+    "categories": {
+      "frontend": "フロントエンド",
+      "languages": "言語",
+      "tools": "バックエンド & ツール"
+    }
+  },
+  "tabs": {
+    "frontend": "高速でアクセシブル、かつ個性的なユーザーインターフェースの構築を得意としています。\n\nNext.js と React を中心にクリーンなコンポーネント設計を行い、滑らかな体験を実現します。",
+    "languages": "これらの言語が私の技術スタックの土台です。UI 構築から堅牢なロジック実装、スケーラブルな Web アプリ開発まで毎日活用しています。\n\nTypeScript による厳密な型付けで保守性を高めています。",
+    "tools": "UI だけでなく NestJS によるフルスタック開発や、Motion・Zustand などモダンな React エコシステムも活用しています。\n\n確かな設計と心地よいアニメーションでプロダクトを完成させます。"
+  },
+  "contacts": {
+    "title": "お問い合わせ",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — メッセージ作成",
+    "statusReady": "送信準備完了",
+    "statusCheck": "赤枠の項目を確認してください",
+    "statusSending": "送信中...",
+    "form": {
+      "name": "お名前",
+      "namePlaceholder": "例：山田 太郎",
+      "email": "メールアドレス",
+      "emailPlaceholder": "name@example.com",
+      "message": "メッセージ",
+      "messagePlaceholder": "プロジェクトやご相談内容をお書きください...",
+      "submit": "送信する",
+      "sending": "送信中..."
+    },
+    "errors": {
+      "name": "お名前は2〜50文字で入力してください",
+      "email": "有効なメールアドレスを入力してください",
+      "message": "メッセージは10〜1000文字で入力してください（HTMLタグ不可）"
+    },
+    "alternative": "フォームから送信、または...",
+    "social": "SNS からもお気軽にご連絡ください",
+    "copyEmail": "メールをコピー",
+    "copied": "コピーしました！",
+    "modal": {
+      "errorTitle": "エラー",
+      "errorMessage": "送信前にすべての項目を正しく入力してください。",
+      "successTitle": "送信準備完了",
+      "successDelivered": "ありがとうございます！メッセージが送信されました。近日中にご返信します。",
+      "successFallback": "入力内容を確認しました！直接メールサーバーが未設定のため、下のボタンからメールアプリで送信できます。",
+      "openMailApp": "メールアプリで開く",
+      "ok": "OK"
+    }
+  },
+  "footer": {
+    "developer": "開発：Yuri Verbitsky",
+    "design": "デザイン：Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}

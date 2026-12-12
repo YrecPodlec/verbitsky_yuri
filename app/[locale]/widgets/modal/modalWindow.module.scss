@@ -1,25 +1,111 @@
-.windowMain{
-  position: absolute;
+@use "../../styles/_colors.scss" as *;
+
+.windowMain {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
   box-sizing: border-box;
   width: 100%;
-  height: 100vh;
-  top: 0;
-  left: 0;
-  padding: 4rem;
-  background-color: rgba(16, 16, 16, 0.7);
+  height: 100dvh;
+  padding: 2rem;
+  background-color: rgba(8, 10, 24, 0.8);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   @media (max-width: 640px) {
-    padding: 1rem;
-    align-content: center;
+    padding: 0.65rem;
   }
 }
-.windowContentMain{
+
+.windowContentMain {
+  width: min(980px, 100%);
+  max-height: 88dvh;
   overflow: hidden;
-  height: 85vh;
   display: flex;
   flex-direction: column;
+  box-shadow:
+    6px 6px 0 0 rgba(255, 0, 102, 0.8),
+    12px 12px 0 0 rgba(0, 255, 255, 0.75),
+    0 24px 60px rgba(0, 0, 0, 0.65);
+
+  @media (max-width: 640px) {
+    max-height: 92dvh;
+    box-shadow:
+      4px 4px 0 0 rgba(255, 0, 102, 0.8),
+      8px 8px 0 0 rgba(0, 255, 255, 0.7);
+  }
 }
-.windowsBodyContent{
+
+.titleBar {
+  padding: 5px 6px;
+}
+
+.titleLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.globeIcon {
+  position: relative;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.cyberHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.65rem 1.15rem;
+  background: linear-gradient(90deg, #0b102c 0%, #152154 65%, #1c1040 100%);
+  border-bottom: 2px solid #00ffff;
+  color: #e6f6ff;
+
+  @media (max-width: 640px) {
+    padding: 0.55rem 0.75rem;
+  }
+}
+
+.cyberSubtitle {
+  font-size: 0.9rem;
+  letter-spacing: 0.05rem;
+  color: #d8ecff;
+
+  @media (max-width: 640px) {
+    font-size: 0.78rem;
+  }
+}
+
+.currentChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid #00ffff;
+  color: #00ffff;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.08rem;
+  flex-shrink: 0;
+}
+
+.currentLed {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #00ff66;
+  box-shadow: 0 0 8px #00ff66;
+}
+
+.windowsBodyContent {
   flex: 1;
-  padding: .5rem;
-  overflow-y: scroll;
+  padding: 0;
+  overflow-y: auto;
+  background: #dfe4ee;
 }

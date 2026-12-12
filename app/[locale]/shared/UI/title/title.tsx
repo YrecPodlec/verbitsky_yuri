@@ -1,16 +1,19 @@
 import React from 'react';
-interface TITLE {
+import styles from './title.module.scss';
+
+interface TitleProps {
     title: string;
+    windowTitle?: string;
 }
-import styles from './title.module.scss'
-const Title = ({title}: TITLE) => {
+
+const Title = ({ title, windowTitle = "section.exe" }: TitleProps) => {
     return (
         <div className={`${styles.windowTitle} window`}>
             <div className="title-bar">
-                <div className="title-bar-text">TITLE</div>
+                <div className="title-bar-text">{windowTitle}</div>
             </div>
-            <div className={`${styles.h1} window-body`}>
-                <h1>{title}</h1>
+            <div className={`${styles.h2} window-body`}>
+                <h2>{title}</h2>
             </div>
         </div>
     );

@@ -1,8 +1,10 @@
 "use client";
-import styles from "./tabs.module.scss"
+
+import styles from "./tabs.module.scss";
 import React, { useState } from 'react';
 
 interface TabPanel {
+    id: string;
     title: string;
     content: React.ReactNode;
 }
@@ -13,23 +15,38 @@ interface TabsProps {
 
 const Tabs: React.FC<TabsProps> = ({ panels }) => {
     const [activeIndex, setActiveIndex] = useState(0);
+    const activePanel = panels[activeIndex] ?? panels[0];
 
     return (
-        <section className={styles.section}>
-            {/* Кнопки */}
-            <div className={styles.btnList}>
-                {panels.map((panel, index) => (
-                    <button
-                        key={index}
-                        onClick={() => setActiveIndex(index)} className={activeIndex === index ? styles.active : styles.pageBtn }>
-                        {panel.title}
-                    </button>
-                ))}
+        <div className={styles.section}>
+            <div className={styles.btnList} role="tablist">
+                {panels.map((panel, index) => {
+                    const isSelected = activeIndex === index;
+                    return (
+                        <button
+                            type="button"
+                            role="tab"
+                            key={panel.id}
+                            id={`tab-${panel.id}`}
+                            aria-selected={isSelected}
+                            aria-controls={`tabpanel-${panel.id}`}
+                            onClick={() => setActiveIndex(index)}
+                            className={isSelected ? styles.active : styles.pageBtn}
+                        >
+                            {panel.title}
+                        </button>
+                    );
+                })}
             </div>
-            <div>
-                {panels[activeIndex].content}
+            <div
+                key={activePanel.id}
+                role="tabpanel"
+                id={`tabpanel-${activePanel.id}`}
+                aria-labelledby={`tab-${activePanel.id}`}
+            >
+                {activePanel.content}
             </div>
-        </section>
+        </div>
     );
 };
 

@@ -1,18 +1,30 @@
-"use client"
+"use client";
+
 import React, { useState } from 'react';
 import styles from './pagination.module.scss';
 
 interface PaginationProps<T> {
     data: T[];
     itemsPerPage: number;
-    renderItems: (items: T[]) => React.ReactNode;
+    renderItems: (items: T[], currentPage: number) => React.ReactNode;
+    prevLabel?: string;
+    nextLabel?: string;
+    pageLabel?: string;
 }
 
-function Pagination<T>({ data, itemsPerPage, renderItems }: PaginationProps<T>) {
+function Pagination<T>({
+    data,
+    itemsPerPage,
+    renderItems,
+    prevLabel = "Previous page",
+    nextLabel = "Next page",
+    pageLabel = "Page",
+}: PaginationProps<T>) {
     const [currentPage, setCurrentPage] = useState(1);
 
     const totalPages = Math.ceil(data.length / itemsPerPage);
-    const startIndex = (currentPage - 1) * itemsPerPage;
+    const safePage = Math.min(currentPage, Math.max(totalPages, 1));
+    const startIndex = (safePage - 1) * itemsPerPage;
     const endIndex = startIndex + itemsPerPage;
     const currentItems = data.slice(startIndex, endIndex);
 
@@ -23,17 +35,19 @@ function Pagination<T>({ data, itemsPerPage, renderItems }: PaginationProps<T>) 
     };
 
     return (
-        <section className={styles.section}>
+        <div className={styles.section}>
             <div className={styles.pageContent}>
-                {renderItems(currentItems)}
+                {renderItems(currentItems, safePage)}
             </div>
 
             {totalPages > 1 && (
-                <div className={styles.paginationControls}>
+                <nav className={styles.paginationControls} aria-label="Pagination">
                     <button
-                        onClick={() => goToPage(currentPage - 1)}
-                        disabled={currentPage === 1}
+                        type="button"
+                        onClick={() => goToPage(safePage - 1)}
+                        disabled={safePage === 1}
                         className={styles.arrow}
+                        aria-label={prevLabel}
                     >
                         ◄
                     </button>
@@ -41,24 +55,30 @@ function Pagination<T>({ data, itemsPerPage, renderItems }: PaginationProps<T>) 
                     <div className={styles.btnList}>
                         {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
                             <button
+                                type="button"
                                 key={page}
                                 onClick={() => goToPage(page)}
-                                className={`${currentPage === page ? `${styles.active}` : styles.pageBtn}`}
+                                className={safePage === page ? styles.active : styles.pageBtn}
+                                aria-label={`${pageLabel} ${page}`}
+                                aria-current={safePage === page ? "page" : undefined}
                             >
                                 {page}
                             </button>
                         ))}
                     </div>
+
                     <button
-                        onClick={() => goToPage(currentPage + 1)}
-                        disabled={currentPage === totalPages}
+                        type="button"
+                        onClick={() => goToPage(safePage + 1)}
+                        disabled={safePage === totalPages}
                         className={styles.arrow}
+                        aria-label={nextLabel}
                     >
                         ►
                     </button>
-                </div>
+                </nav>
             )}
-        </section>
+        </div>
     );
 }
 

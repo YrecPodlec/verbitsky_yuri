@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <!-- Classic pixelated retro 4-pane window flag -->
+  <rect x="6" y="18" width="4" height="4" fill="#000000"/>
+  <rect x="10" y="16" width="4" height="4" fill="#000000"/>
+  <rect x="6" y="26" width="4" height="4" fill="#000000"/>
+  <rect x="10" y="24" width="4" height="4" fill="#000000"/>
+  <rect x="6" y="34" width="4" height="4" fill="#000000"/>
+  <rect x="10" y="32" width="4" height="4" fill="#000000"/>
+  <rect x="6" y="42" width="4" height="4" fill="#000000"/>
+  <rect x="10" y="40" width="4" height="4" fill="#000000"/>
+
+  <!-- Top-left Red pane -->
+  <path d="M16 14 H34 V30 H16 Z" fill="#000000"/>
+  <path d="M18 16 H32 V28 H18 Z" fill="#FF3B30"/>
+  <rect x="20" y="18" width="4" height="4" fill="#FF8A80"/>
+
+  <!-- Top-right Green pane -->
+  <path d="M36 10 H56 V28 H36 Z" fill="#000000"/>
+  <path d="M38 12 H54 V26 H38 Z" fill="#34C759"/>
+  <rect x="40" y="14" width="4" height="4" fill="#A5F3B8"/>
+
+  <!-- Bottom-left Blue pane -->
+  <path d="M16 32 H34 V48 H16 Z" fill="#000000"/>
+  <path d="M18 34 H32 V46 H18 Z" fill="#0088FF"/>
+  <rect x="20" y="36" width="4" height="4" fill="#80CCFF"/>
+
+  <!-- Bottom-right Yellow pane -->
+  <path d="M36 30 H56 V48 H36 Z" fill="#000000"/>
+  <path d="M38 32 H54 V46 H38 Z" fill="#FFD60A"/>
+  <rect x="40" y="34" width="4" height="4" fill="#FFF3A1"/>
+</svg>

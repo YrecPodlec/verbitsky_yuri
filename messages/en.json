@@ -1,57 +1,187 @@
 {
+  "metadata": {
+    "title": "Yuri Verbitsky | Fullstack Web Developer",
+    "description": "Portfolio of Yuri Verbitsky — Fullstack Web Developer crafting clean, fast, and expressive web applications with Next.js, React, NestJS, and TypeScript."
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Starting Yuri Verbitsky Portfolio...",
+    "skip": "Click or press Esc to skip"
+  },
   "navbar": {
     "about": "ABOUT ME",
     "projects": "PROJECTS",
     "skills": "SKILLS",
     "contacts": "CONTACTS",
-    "more": "MORE INFO"
+    "more": "MORE INFO",
+    "language": "LANGUAGE",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "backToTop": "Back to top",
+    "crtLabel": "CRT",
+    "crtTitle": "Toggle retro CRT monitor scanlines",
+    "onlineStatus": "Online · Open to projects",
+    "scrollTop": "TOP"
+  },
+  "languageModal": {
+    "title": "CHOOSE YOUR LANGUAGE",
+    "subtitle": "Select your region & interface language",
+    "searchPlaceholder": "Search language, country, or code...",
+    "clearSearch": "Clear search",
+    "resetFilters": "Reset filters",
+    "empty": "No matching languages or countries found.",
+    "active": "ACTIVE",
+    "allContinents": "All Regions",
+    "continents": {
+      "europe": "Europe",
+      "northAmerica": "North America",
+      "southAmerica": "South America",
+      "asia": "Asia & Middle East",
+      "oceania": "Oceania"
+    },
+    "statusReady": "Click any card to switch immediately",
+    "statusLocales": "19 languages · 5 continents",
+    "statusEsc": "Esc to close"
   },
   "welcome": {
+    "statusBanner": "ONLINE · AVAILABLE FOR NEW PROJECTS",
     "projects": "Real Projects",
-    "experience": "Years experience",
+    "experience": "Years Experience",
     "libs": "Libraries",
     "frameworks": "Frameworks",
-    "windowBody": "I craft clean and modern web apps that make ideas come alive",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "I craft clean and modern web apps that bring bold ideas to life",
+    "role": "FULLSTACK WEB DEVELOPER",
     "name": "Yuri Verbitsky",
-    "media": "Find me in social media, click the links below"
+    "media": "Find me on social media — click the links below",
+    "statusHelp": "Press F1 for help",
+    "statusSlide": "Ready",
+    "statusCpu": "CPU Usage",
+    "restoreWindow": "Restore portfolio.exe",
+    "helpTitle": "Portfolio Help (F1)",
+    "helpIntro": "Welcome to Yuri Verbitsky's interactive Win98 OS portfolio!",
+    "helpTips": "Use the OS top bar to track your section, toggle the CRT monitor shader anytime, click any project window to inspect its tech stack, or switch EN/RU instantly.",
+    "helpClose": "Got it"
   },
   "fastLine": {
     "design": "DESIGN",
-    "wdev": "WEB DEVELOPING",
+    "wdev": "WEB DEVELOPMENT",
     "prog": "PROGRAMMING",
     "ai": "AI",
     "fuls": "FULLSTACK"
   },
-  "contacts": {
-    "title": "CONTACTS",
-    "form": {
-      "name": "YOUR NAME",
-      "email": "EMAIL",
-      "message": "YOUR MESSAGE",
-      "submit": "SEND"
-    },
-    "errors": {
-      "name": "Name must be 10–50 letters only",
-      "email": "Valid email: YourMail @ gmail.com or another domen",
-      "message": "Message must be at least 10 characters"
-    },
-    "alternative": "Fill out the form, or...",
-    "social": "Find me in social media, click the links below",
-    "modal": {
-      "title": "ERROR",
-      "message": "Please fill out all fields correctly before sending.",
-      "ok": "OK"
-    },
-    "success": "Form sent successfully!"
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — Notepad",
+    "cardTwoTitle": "now_building.txt — Notepad",
+    "first": "Four years ago, I tried web development for the first time at university. Honestly, back then I thought I would go into game dev, but building websites unexpectedly hooked me.",
+    "second": "Since then, I've kept expanding my horizons: moving from my first simple pages to full-stack production apps, exploring new architectures and approaches to crafting great interfaces.",
+    "third": "I'm currently studying at my second university, testing modern frameworks and tools, and constantly looking for fresh ways to make the web faster, smoother, and more memorable."
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "Click any project to inspect details, tech stack, and live preview",
+    "viewDetails": "Details",
+    "openLive": "Live Site",
+    "currentSite": "Current Site",
+    "close": "Close",
+    "techStack": "Tech Stack",
+    "prevPage": "Previous page",
+    "nextPage": "Next page",
+    "prevProject": "Previous project",
+    "nextProject": "Next project",
+    "pageLabel": "Page",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Yuri Verbitsky Portfolio",
+        "category": "Personal Portfolio",
+        "description": "Retro Windows 98 meets cyberpunk personal portfolio built with Next.js App Router, next-intl bilingual localization (EN/RU), custom motion animations, and interactive Win98 windows."
+      },
+      "irinaArt": {
+        "title": "Irina Verbitsky Art Gallery",
+        "category": "Artist Showcase & Gallery",
+        "description": "Multilingual online portfolio and artwork showcase for artist Irina Verbitsky, featuring clean visual hierarchy, curated gallery presentation, and responsive layout."
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "Computer Vision Web App",
+        "description": "Full-stack image processing web application pairing a modern client interface with a Python FastAPI + OpenCV backend for real-time computer vision operations."
+      },
+      "montagePortfolio": {
+        "title": "Skipper — Video Montage Portfolio",
+        "category": "Creative Portfolio",
+        "description": "Dynamic showcase website for a video editor featuring showreels, structured project highlights, and smooth visual transitions tailored for media content."
+      },
+      "happyStudio": {
+        "title": "Photo Studio HAPPY",
+        "category": "Commercial Website",
+        "description": "Modern landing and booking experience for a photography studio with hall showcases, visual galleries, service details, and mobile-first navigation."
+      },
+      "hotLook": {
+        "title": "HOT LOOK — Women's Clothing Store",
+        "category": "E-Commerce Web App",
+        "description": "Online fashion storefront featuring product catalog browsing, collection filtering, responsive product cards, and a streamlined shopping flow."
+      }
+    }
   },
   "textAdd": {
-    "text": "For me, every project is not just a set of code, but a story about how an idea turns into a working product. I try to have logic behind the interfaces, and user—friendliness behind the logic."
+    "tag": "PHILOSOPHY.SYS",
+    "text": "For me, every project is not just a set of code, but a story about how an idea turns into a working product. I strive for clear logic behind every interface, and genuine user-friendliness behind the logic."
   },
-  "aboutText": {
-    "first": "Four years ago, I tried my hand at web development for the first time at university. Honestly, at that time I thought I would go to game dev, but the code for websites suddenly tightened", "second": "Since then, I've been expanding my horizons: from the first simple pages,\n I've moved on to a full-fledged workbench, trying different technologies and approaches to\n creating interfaces.", "third": "I'm currently studying at my second university, testing new techniques and frameworks, \n and constantly looking for fresh ways to make the web faster, more convenient, and more beautiful"
+  "skills": {
+    "title": "SKILLS",
+    "windowTitle": "skills.sys",
+    "systemNote": "System status: Production-ready",
+    "categories": {
+      "frontend": "Frontend",
+      "languages": "Languages",
+      "tools": "Backend & Tools"
+    }
   },
   "tabs": {
-    "languages": "These languages became the basis of my stack. I use them to create interfaces, write logic, and try different approaches to development. \n\n I prefer to type the data directly, which makes the application better and minimizes the risk of errors.",
-    "frontend": "I build the user-facing part of applications, creating interfaces that are both functional and visually appealing.\n\n I enjoy working with components, managing state, and experimenting with different frameworks to improve user experience. Writing clean, typed code helps me prevent errors and keep projects maintainable."
+    "frontend": "I build the user-facing part of applications, creating interfaces that are fast, accessible, and visually distinctive.\n\nI enjoy designing clean component architectures, managing state cleanly, and using Next.js and React to deliver smooth user experiences.",
+    "languages": "These languages form the core of my stack. I use them daily to build interfaces, write reliable business logic, and ship scalable web applications.\n\nI prefer strict TypeScript typing to catch issues early and keep codebases maintainable.",
+    "tools": "Beyond UI, I work across the full stack with NestJS and modern React ecosystem tools like Motion and Zustand.\n\nCombining solid architecture, crisp animations, and predictable state management helps ship complete products end to end."
+  },
+  "contacts": {
+    "title": "CONTACTS",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — Mail Composer",
+    "statusReady": "Ready to send",
+    "statusCheck": "Check highlighted fields",
+    "statusSending": "Transmitting...",
+    "form": {
+      "name": "YOUR NAME",
+      "namePlaceholder": "e.g. Alex Johnson",
+      "email": "EMAIL",
+      "emailPlaceholder": "name@example.com",
+      "message": "YOUR MESSAGE",
+      "messagePlaceholder": "Tell me about your project or idea...",
+      "submit": "SEND MESSAGE",
+      "sending": "SENDING..."
+    },
+    "errors": {
+      "name": "Name must be 2–50 letters",
+      "email": "Please enter a valid email address (e.g. name@example.com)",
+      "message": "Message must be between 10 and 1000 characters (no HTML tags)"
+    },
+    "alternative": "Fill out the form, or...",
+    "social": "Find me on social media — click the links below",
+    "copyEmail": "Copy email",
+    "copied": "Copied!",
+    "modal": {
+      "errorTitle": "ERROR",
+      "errorMessage": "Please fill out all fields correctly before sending.",
+      "successTitle": "MESSAGE READY",
+      "successDelivered": "Thanks! Your message has been sent successfully. I'll get back to you soon.",
+      "successFallback": "Message validated! Direct mail server is not configured yet — click below to send it right away via your email client.",
+      "openMailApp": "Open in Email App",
+      "ok": "OK"
+    }
+  },
+  "footer": {
+    "developer": "Developer: Yuri Verbitsky",
+    "design": "Design: Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
   }
 }

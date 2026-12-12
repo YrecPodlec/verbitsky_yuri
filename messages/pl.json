@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "title": "Yuri Verbitsky | Fullstack Web Developer",
+    "description": "Portfolio Yuriego Verbitsky'ego — Fullstack Web Developera tworzącego szybkie, czyste i wyraziste aplikacje webowe w Next.js, React, NestJS i TypeScript."
+  },
+  "preloader": {
+    "title": "MICROSOFT WINDOWS 98",
+    "subtitle": "Uruchamianie portfolio Yuri Verbitsky...",
+    "skip": "Kliknij lub naciśnij Esc, aby pominąć"
+  },
+  "navbar": {
+    "about": "O MNIE",
+    "projects": "PROJEKTY",
+    "skills": "UMIEJĘTNOŚCI",
+    "contacts": "KONTAKT",
+    "more": "WIĘCEJ",
+    "language": "JĘZYK",
+    "openMenu": "Otwórz menu nawigacji",
+    "closeMenu": "Zamknij menu nawigacji",
+    "backToTop": "Powrót na górę",
+    "crtLabel": "CRT",
+    "crtTitle": "Przełącz efekt retro monitora CRT",
+    "onlineStatus": "Online · Dostępny do projektów",
+    "scrollTop": "GÓRA"
+  },
+  "languageModal": {
+    "title": "WYBIERZ JĘZYK",
+    "subtitle": "Wybierz region oraz język interfejsu",
+    "searchPlaceholder": "Szukaj języka, kraju lub kodu...",
+    "clearSearch": "Wyczyść wyszukiwanie",
+    "resetFilters": "Resetuj filtry",
+    "empty": "Nie znaleziono pasujących języków ani krajów.",
+    "active": "AKTYWNY",
+    "allContinents": "Wszystkie regiony",
+    "continents": {
+      "europe": "Europa",
+      "northAmerica": "Ameryka Północna",
+      "southAmerica": "Ameryka Południowa",
+      "asia": "Azja i Bliski Wschód",
+      "oceania": "Oceania"
+    },
+    "statusReady": "Kliknij dowolną kartę, aby przełączyć natychmiast",
+    "statusLocales": "19 języków · 5 kontynentów",
+    "statusEsc": "Esc aby zamknąć"
+  },
+  "welcome": {
+    "statusBanner": "ONLINE · DOSTĘPNY DO NOWYCH PROJEKTÓW",
+    "projects": "Realne projekty",
+    "experience": "Lata doświadczenia",
+    "libs": "Biblioteki",
+    "frameworks": "Frameworki",
+    "windowTitle": "portfolio.exe — Yuri Verbitsky",
+    "windowBody": "Tworzę czyste i nowoczesne aplikacje webowe, które zamieniają odważne pomysły w rzeczywistość",
+    "role": "FULLSTACK WEB DEVELOPER",
+    "name": "Yuri Verbitsky",
+    "media": "Znajdź mnie w mediach społecznościowych — linki poniżej",
+    "statusHelp": "Naciśnij F1 po pomoc",
+    "statusSlide": "Gotowe",
+    "statusCpu": "Użycie CPU",
+    "restoreWindow": "Przywróć portfolio.exe",
+    "helpTitle": "Pomoc portfolio (F1)",
+    "helpIntro": "Witaj w interaktywnym portfolio Win98 OS Yuriego Verbitsky'ego!",
+    "helpTips": "Użyj górnego paska do nawigacji, przełączaj efekt CRT kiedy chcesz, klikaj projekty aby sprawdzić stack lub zmień język jednym kliknięciem.",
+    "helpClose": "Rozumiem"
+  },
+  "fastLine": {
+    "design": "DESIGN",
+    "wdev": "WEB DEVELOPMENT",
+    "prog": "PROGRAMOWANIE",
+    "ai": "AI",
+    "fuls": "FULLSTACK"
+  },
+  "aboutText": {
+    "windowTitle": "about_me.txt",
+    "cardOneTitle": "origin_story.txt — Notatnik",
+    "cardTwoTitle": "now_building.txt — Notatnik",
+    "first": "Cztery lata temu po raz pierwszy spróbowałem web developmentu na studiach. Szczerze mówiąc myślałem wtedy o gamedevie, ale tworzenie stron wciągnęło mnie bez reszty.",
+    "second": "Od tamtej pory stale poszerzam horyzonty: od pierwszych prostych stron po pełnoprawne aplikacje fullstack, odkrywając nowoczesne architektury i świetne interfejsy.",
+    "third": "Obecnie studiuję na drugim kierunku, testuję nowoczesne frameworki i narzędzia oraz nieustannie szukam sposobów, by sieć była szybsza, płynniejsza i bardziej pamiętna."
+  },
+  "projects": {
+    "windowTitle": "projects.exe",
+    "subtitle": "Kliknij projekt, aby zobaczyć szczegóły, stack technologiczny i link",
+    "viewDetails": "Szczegóły",
+    "openLive": "Otwórz stronę",
+    "currentSite": "Bieżąca strona",
+    "close": "Zamknij",
+    "techStack": "Stack technologiczny",
+    "prevPage": "Poprzednia strona",
+    "nextPage": "Następna strona",
+    "prevProject": "Poprzedni projekt",
+    "nextProject": "Następny projekt",
+    "pageLabel": "Strona",
+    "items": {
+      "yuriPortfolio": {
+        "title": "Portfolio Yuri Verbitsky",
+        "category": "Osobiste portfolio",
+        "description": "Osobiste portfolio w stylu retro Windows 98 × cyberpunk stworzone w Next.js App Router, z wielojęzycznością, animacjami Motion i interaktywnymi oknami Win98."
+      },
+      "irinaArt": {
+        "title": "Galeria Sztuki Irina Verbitsky",
+        "category": "Portfolio artystki i galeria",
+        "description": "Wielojęzyczne portfolio online i galeria prac artystki Iriny Verbitsky z przejrzystą hierarchią wizualną i responsywnym układem."
+      },
+      "fastApiOpencv": {
+        "title": "FastAPI OpenCV Image Studio",
+        "category": "Aplikacja Computer Vision",
+        "description": "Aplikacja fullstack do przetwarzania obrazów łącząca nowoczesny frontend z backendem Python FastAPI + OpenCV."
+      },
+      "montagePortfolio": {
+        "title": "Skipper — Portfolio Montażu Wideo",
+        "category": "Portfolio kreatywne",
+        "description": "Dynamiczna strona dla montażysty wideo z showreelami, wyróżnionymi projektami i płynnymi przejściami."
+      },
+      "happyStudio": {
+        "title": "Studio Fotograficzne HAPPY",
+        "category": "Strona komercyjna",
+        "description": "Nowoczesna strona studia fotograficznego z prezentacją sal, galeriami, ofertą usług i nawigacją mobile-first."
+      },
+      "hotLook": {
+        "title": "HOT LOOK — Sklep z Modą Damską",
+        "category": "Sklep E-Commerce",
+        "description": "Internetowy sklep odzieżowy z katalogiem kolekcji, responsywnymi kartami produktów i wygodnym przeglądaniem."
+      }
+    }
+  },
+  "textAdd": {
+    "tag": "PHILOSOPHY.SYS",
+    "text": "Dla mnie każdy projekt to nie tylko kod, lecz historia o tym, jak pomysł staje się działającym produktem. Dbam o przejrzystą logikę za każdym interfejsem i prawdziwą wygodę użytkownika."
+  },
+  "skills": {
+    "title": "UMIEJĘTNOŚCI",
+    "windowTitle": "skills.sys",
+    "systemNote": "Status systemu: gotowy na produkcję",
+    "categories": {
+      "frontend": "Frontend",
+      "languages": "Języki",
+      "tools": "Backend i narzędzia"
+    }
+  },
+  "tabs": {
+    "frontend": "Buduję warstwę wizualną aplikacji, tworząc szybkie, dostępne i charakterystyczne interfejsy.\n\nLubię projektować czystą architekturę komponentów w Next.js i React, aby dostarczać płynne wrażenia użytkownikom.",
+    "languages": "Te języki stanowią fundament mojego stacku. Codziennie wykorzystuję je do tworzenia interfejsów, niezawodnej logiki biznesowej i skalowalnych aplikacji.\n\nPreferuję ścisłe typowanie w TypeScript, aby wykrywać błędy na wczesnym etapie.",
+    "tools": "Poza frontendem pracuję fullstackowo z NestJS oraz nowoczesnymi narzędziami React, takimi jak Motion i Zustand.\n\nPołączenie solidnej architektury, płynnych animacji i przewidywalnego stanu pozwala dowozić kompletne produkty."
+  },
+  "contacts": {
+    "title": "KONTAKT",
+    "windowTitle": "contacts.exe",
+    "formWindowTitle": "send_message.exe — Nowa wiadomość",
+    "statusReady": "Gotowe do wysłania",
+    "statusCheck": "Sprawdź wyróżnione pola",
+    "statusSending": "Wysyłanie...",
+    "form": {
+      "name": "TWOJE IMIĘ",
+      "namePlaceholder": "np. Jan Kowalski",
+      "email": "E-MAIL",
+      "emailPlaceholder": "nazwa@przyklad.pl",
+      "message": "TWOJA WIADOMOŚĆ",
+      "messagePlaceholder": "Opowiedz o swoim projekcie lub pomyśle...",
+      "submit": "WYŚLIJ WIADOMOŚĆ",
+      "sending": "WYSYŁANIE..."
+    },
+    "errors": {
+      "name": "Imię musi zawierać od 2 do 50 liter",
+      "email": "Podaj prawidłowy adres e-mail",
+      "message": "Wiadomość musi mieć od 10 do 1000 znaków (bez HTML)"
+    },
+    "alternative": "Wypełnij formularz lub...",
+    "social": "Znajdź mnie w mediach społecznościowych poniżej",
+    "copyEmail": "Kopiuj e-mail",
+    "copied": "Skopiowano!",
+    "modal": {
+      "errorTitle": "BŁĄD",
+      "errorMessage": "Wypełnij poprawnie wszystkie pola przed wysłaniem.",
+      "successTitle": "WIADOMOŚĆ GOTOWA",
+      "successDelivered": "Dzięki! Twoja wiadomość została wysłana. Odezwę się wkrótce.",
+      "successFallback": "Wiadomość zweryfikowana! Bezpośredni serwer poczty nie jest jeszcze skonfigurowany — kliknij poniżej, aby wysłać ją przez klienta poczty.",
+      "openMailApp": "Otwórz w poczcie",
+      "ok": "OK"
+    }
+  },
+  "footer": {
+    "developer": "Rozwój: Yuri Verbitsky",
+    "design": "Projekt: Yuri Verbitsky",
+    "rights": "Yuri Verbitsky"
+  }
+}
